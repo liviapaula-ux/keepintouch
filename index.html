@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa de Maternidade | Inscrição Premium</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        background: #f7f8fc;
+        color: #2b2b2b;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #4f46e5;
+        margin-bottom: 10px;
+    }
+
+    .subtitle {
+        text-align: center;
+        color: #666;
+        margin-bottom: 40px;
+        font-size: 17px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+        gap: 24px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+    }
+
+    .pillar {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 12px;
+        color: #111827;
+    }
+
+    .desc {
+        font-size: 14px;
+        color: #6b7280;
+        margin-bottom: 20px;
+    }
+
+    .question {
+        margin-bottom: 18px;
+    }
+
+    .question label {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 8px;
+        font-weight: 500;
+    }
+
+    .scale {
+        display: flex;
+        gap: 8px;
+    }
+
+    .scale button {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: none;
+        background: #eef2ff;
+        color: #4f46e5;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .scale button:hover {
+        background: #4f46e5;
+        color: white;
+    }
+
+    textarea, input {
+        width: 100%;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 10px;
+        margin-top: 8px;
+        font-size: 14px;
+    }
+
+    .footer {
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .btn {
+        background: #ef4444;
+        color: white;
+        border: none;
+        padding: 14px 30px;
+        border-radius: 12px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        background: #dc2626;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Programa de Maternidade 💙</h1>
+    <p class="subtitle">
+        Para garantir acesso aos mimos e experiências do programa, algumas etapas são obrigatórias.  
+        Queremos entender melhor seus interesses para personalizar sua jornada.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="pillar">1️⃣ Desenvolvimento e Carreira</div>
+            <div class="desc">Mentoria voltada à preparação profissional durante gestação, licença e retorno.</div>
+
+            <div class="question">
+                <label>Qual seu interesse em iniciar mentoria de carreira?</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>Durante a licença, gostaria de uma sessão de preparo para retorno?</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <textarea placeholder="Tema de maior interesse"></textarea>
+        </div>
+
+        <div class="card">
+            <div class="pillar">2️⃣ Acolhimento Social</div>
+            <div class="desc">Conecta o programa às suas necessidades pessoais e familiares.</div>
+
+            <div class="question">
+                <label>Qual seu interesse em iniciar acolhimento social?</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>Durante a licença, gostaria de contatos periódicos?</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <textarea placeholder="Existe algum tema prioritário?"></textarea>
+        </div>
+
+        <div class="card">
+            <div class="pillar">3️⃣ Liderança</div>
+            <div class="desc">Entendemos como você prefere viver sua comunicação com a liderança.</div>
+
+            <div class="question">
+                <label>Conforto em compartilhar a notícia com a liderança</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>Conforto em receber contatos durante licença</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <input type="text" placeholder="Frequência ideal de contato">
+        </div>
+
+        <div class="card">
+            <div class="pillar">4️⃣ Bem-estar e Jornada</div>
+            <div class="desc">Ajustamos conteúdos e experiências conforme seu momento.</div>
+
+            <div class="question">
+                <label>Interesse em conteúdos de saúde e bem-estar</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <label>Interesse em encontros com outras participantes</label>
+                <div class="scale">
+                    <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button>
+                </div>
+            </div>
+
+            <textarea placeholder="Tema mais importante para você hoje"></textarea>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <button class="btn">Enviar inscrição</button>
+    </div>
+</div>
+
+</body>
+</html>
